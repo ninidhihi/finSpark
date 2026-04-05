@@ -1,0 +1,8 @@
+{
+  "/features/page": "app/features/page.js",
+  "/funnels/page": "app/funnels/page.js",
+  "/page": "app/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/insights/page": "app/insights/page.js",
+  "/settings/page": "app/settings/page.js"
+}

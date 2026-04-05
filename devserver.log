@@ -1,0 +1,91 @@
+
+> featurepulse@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.2.4
+   - Local:        http://localhost:3000
+   - Network:      http://172.19.134.160:3000
+
+ ✓ Starting...
+ ✓ Ready in 3.7s
+ ○ Compiling / ...
+ ✓ Compiled / in 1151ms (732 modules)
+ GET / 200 in 1530ms
+ GET / 200 in 178ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 2.8s (1863 modules)
+ GET /dashboard 200 in 3064ms
+ GET /dashboard 200 in 38ms
+ GET /dashboard 200 in 29ms
+ ○ Compiling /features ...
+ ✓ Compiled /features in 1004ms (1880 modules)
+ GET /features 200 in 1205ms
+ ○ Compiling /insights ...
+ ✓ Compiled /insights in 674ms (1889 modules)
+ GET /insights 200 in 779ms
+ ○ Compiling /settings ...
+ ✓ Compiled /settings in 652ms (1900 modules)
+ GET /settings 200 in 741ms
+ GET /dashboard 200 in 60ms
+ GET /features 200 in 67ms
+ ○ Compiling /funnels ...
+ ✓ Compiled /funnels in 1004ms (1903 modules)
+ GET /funnels 200 in 1175ms
+ GET /funnels 200 in 24ms
+ ✓ Compiled /insights in 332ms (1010 modules)
+ GET /insights 200 in 420ms
+ GET /dashboard 200 in 30ms
+ GET /features 200 in 58ms
+ GET /funnels 200 in 26ms
+ GET /dashboard 200 in 274ms
+ GET /features 200 in 81ms
+ GET /funnels 200 in 71ms
+ GET /insights 200 in 69ms
+ GET /settings 200 in 113ms
+ GET /features 200 in 44ms
+ GET /dashboard 200 in 52ms
+ GET /features 200 in 62ms
+ GET /funnels 200 in 51ms
+ ✓ Compiled in 6.3s (1904 modules)
+ GET /funnels 200 in 1947ms
+ ○ Compiling / ...
+ ✓ Compiled / in 1952ms (1010 modules)
+ GET / 200 in 2255ms
+ ✓ Compiled in 3.2s (1911 modules)
+ GET / 200 in 166ms
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 527ms (1010 modules)
+ GET /dashboard 200 in 1199ms
+ GET / 200 in 664ms
+ GET /dashboard 200 in 71ms
+ GET /dashboard 200 in 210ms
+ GET / 200 in 94ms
+ GET /dashboard 200 in 102ms
+ GET / 200 in 199ms
+ GET /dashboard 200 in 58ms
+ GET /features 200 in 93ms
+ GET /funnels 200 in 82ms
+ GET /insights 200 in 86ms
+ GET /settings 200 in 85ms
+ GET /insights 200 in 61ms
+ GET /funnels 200 in 53ms
+ GET /dashboard 200 in 52ms
+ GET /features 200 in 64ms
+ GET /funnels 200 in 55ms
+ GET /settings 200 in 63ms
+ GET /dashboard 200 in 50ms
+ GET /features 200 in 60ms
+ GET /insights 200 in 53ms
+ GET /settings 200 in 65ms
+ GET /dashboard 200 in 54ms
+ ✓ Compiled in 3.7s (1903 modules)
+ ⚠ ./app/globals.css.webpack[javascript/auto]!=!./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[10].use[3]!./app/globals.css
+Warning
+
+(663:3) autoprefixer: end value has mixed support, consider using flex-end instead
+
+Import trace for requested module:
+./app/globals.css.webpack[javascript/auto]!=!./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[13].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[13].oneOf[10].use[3]!./app/globals.css
+./app/globals.css
+ GET /dashboard 200 in 187ms
+ GET / 200 in 181ms
